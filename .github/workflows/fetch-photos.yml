@@ -1,0 +1,47 @@
+name: fetch-photos
+
+on:
+  push:
+    paths:
+      - '.github/workflows/fetch-photos.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the photos from the personal site
+        run: |
+          set -e
+          mkdir -p assets/img
+          while read -r name src; do
+            [ -z "$name" ] && continue
+            curl -fsSL "https://captainshiref.github.io/${src}.jpg" -o "assets/img/${name}.jpg"
+          done <<'LIST'
+          hero p3
+          academy-banner p12
+          academy-kids p8
+          academy-coach p6
+          captain-champions p2
+          captain-hands p9
+          event-stadium p4
+          event-team p7
+          band-1 p1
+          band-2 p5
+          band-3 p11
+          band-4 p10
+          LIST
+          ls -l assets/img
+
+      - name: Commit them into the repo
+        run: |
+          git config user.name "SM Digital"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/img
+          git diff --cached --quiet && echo "nothing to commit" || git commit -m "Add the site photos to the repo"
+          git push
