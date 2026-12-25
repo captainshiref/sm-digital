@@ -118,7 +118,10 @@
       }
       return '<div class="log-row' + (cover ? '' : ' log-row--bare') + (bits ? ' log-row--num' : '') + '">' +
         (cover ? img(lb, cover, t(w.name), 160, 120) : '') +
-        '<div class="log-main"><b>' + esc(t(w.name)) + '</b><span>' + esc(meta(w)) + '</span></div>' +
+        '<div class="log-main"><b>' + esc(t(w.name)) + '</b><span>' + esc(meta(w)) + '</span>' +
+        ((w.statsLine && (w.stats || []).length) ? '<span class="log-plat">' + w.stats.map(function (st) {
+          return esc(t(st.label)) + ' ' + esc(t(st.value) || st.value);
+        }).join(' · ') + '</span>' : '') + '</div>' +
         '<div class="log-what">' + esc(t(w.what)) + '</div>' +
         (bits ? '<div class="log-num">' + bits + '</div>' : '') + '</div>';
     }).join('');
