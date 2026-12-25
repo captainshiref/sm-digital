@@ -73,7 +73,11 @@
       return '<article class="e-row" id="w-' + esc(w.id) + '">' +
         (cover ? img(eb, cover, t(w.name), 400, 300) : '<span class="e-ph">' + T.noimg + '</span>') +
         '<div class="e-main"><b>' + esc(t(w.name)) + '</b>' +
-        '<span>' + esc([t(w.place), t(w.date)].filter(function (x) { return x; }).join(' · ')) + '</span>' +
+        (((w.events || []).length) ?
+          w.events.map(function (ev) {
+            return '<span class="e-ev">' + esc(t(ev.name)) + ' — ' + esc(t(ev.place)) + '</span>';
+          }).join('')
+          : '<span>' + esc([t(w.place), t(w.date)].filter(function (x) { return x; }).join(' · ')) + '</span>') +
         ((w.pending || w.detailsPending) ? '<em>[' + T.miss + ']</em>' : '') + '</div>' +
         '<div class="e-what">' + esc(t(w.what)) + '</div>' +
         ((w.images || []).length > 1 ? '<div class="e-gal">' + w.images.map(function (f) { return img(eb, f, t(w.name), 400, 300); }).join('') + '</div>' : '') +

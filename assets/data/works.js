@@ -98,18 +98,14 @@ window.SM_WORKS = [
   {
     id: "jjf",
     group: "event",
-    pending: false,
-    detailsPending: true,
     name: { ar: "الاتحاد المصري للجيت كوني دو", en: "Jeet Kune Do Egyptian Federation" },
     field: { ar: "اتحاد رياضي", en: "Sports federation" },
-    place: { ar: "[المكان]", en: "[Place]" },
-    date: { ar: "[التاريخ]", en: "[Date]" },
+    events: [
+      { name: { ar: "كأس مصر للجيت كوني دو", en: "Egypt Cup for Jeet Kune Do" }, place: { ar: "رأس البر", en: "Ras El Bar" } },
+      { name: { ar: "بطل مصر للجيت كوني دو", en: "Egypt Champion for Jeet Kune Do" }, place: { ar: "استاد القاهرة", en: "Cairo Stadium" } }
+    ],
     what: { ar: "تصوير وتصميم", en: "Filming and design" },
-    problem: { ar: "", en: "" },
-    solution: { ar: "", en: "" },
-    result: { ar: "", en: "" },
-    note: { ar: "حدثين اتصوروا واتصمموا. اسم الحدثين والتواريخ والصور مستنيين من الكابتن.", en: "Two events filmed and designed. Event names, dates and photos are waiting on the captain." },
-    images: []
+    images: ["jjf-1.webp", "jjf-2.webp", "jjf-3.webp", "jjf-4.webp"]
   },
   {
     id: "events",
