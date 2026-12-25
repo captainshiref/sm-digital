@@ -251,7 +251,7 @@ footer a:hover{color:var(--gold2)}
 @media (max-width:560px){.log-ph{width:64px;height:52px}}
 
 /* brand cards */
-.brand-grid{display:grid;gap:14px}
+.brand-grid{display:grid;gap:14px;align-items:start}
 @media (min-width:760px){.brand-grid{grid-template-columns:repeat(3,1fr)}}
 .b-card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--panel);display:flex;flex-direction:column}
 .b-media{position:relative}
