@@ -96,6 +96,22 @@ window.SM_WORKS = [
     images: ["rma-1.webp", "rma-2.webp", "rma-3.webp", "rma-4.webp", "rma-5.webp"]
   },
   {
+    id: "jjf",
+    group: "event",
+    pending: false,
+    detailsPending: true,
+    name: { ar: "الاتحاد المصري للجيت كوني دو", en: "Jeet Kune Do Egyptian Federation" },
+    field: { ar: "اتحاد رياضي", en: "Sports federation" },
+    place: { ar: "[المكان]", en: "[Place]" },
+    date: { ar: "[التاريخ]", en: "[Date]" },
+    what: { ar: "تصوير وتصميم", en: "Filming and design" },
+    problem: { ar: "", en: "" },
+    solution: { ar: "", en: "" },
+    result: { ar: "", en: "" },
+    note: { ar: "حدثين اتصوروا واتصمموا. اسم الحدثين والتواريخ والصور مستنيين من الكابتن.", en: "Two events filmed and designed. Event names, dates and photos are waiting on the captain." },
+    images: []
+  },
+  {
     id: "events",
     group: "event",
     pending: false,
