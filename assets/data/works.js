@@ -25,6 +25,10 @@ window.SM_WORKS = [
     },
     result: { ar: "", en: "" },
     note: { ar: "الكابتن بدأ لها الدعاية من الصفر.", en: "The captain started its promotion from zero." },
+    stats: [
+      { label: { ar: "تيك توك", en: "TikTok" }, value: "3,329", sub: { ar: "متابع · 2,869 لايك", en: "followers · 2,869 likes" } },
+      { label: { ar: "فيسبوك", en: "Facebook" }, value: "3,000", sub: { ar: "متابع · 100% recommend من 36 تقييم", en: "followers · 100% recommend from 36 reviews" } }
+    ],
     images: ["academy-banner.webp", "academy-kids.webp", "academy-coach.webp"]
   },
   {

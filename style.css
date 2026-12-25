@@ -291,3 +291,9 @@ footer a:hover{color:var(--gold2)}
 .b-vid{font-size:.76rem;font-weight:700;color:var(--gold2);border:1px solid rgba(201,150,47,.4);
   background:var(--gold-soft);border-radius:999px;padding:6px 12px}
 .b-vid:hover{background:rgba(201,150,47,.2)}
+
+.b-stats{display:grid;gap:8px;margin-top:auto;border-top:1px solid var(--line);padding-top:12px}
+.b-stat{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"v l" "v s";gap:0 10px;align-items:center}
+.b-sv{grid-area:v;font-family:var(--font-en);font-size:1.15rem;font-weight:800;color:var(--gold2);direction:ltr}
+.b-sl{grid-area:l;font-size:.78rem;font-weight:700;color:var(--text)}
+.b-ss{grid-area:s;font-size:.72rem;color:var(--muted)}
