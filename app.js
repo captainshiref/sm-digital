@@ -55,9 +55,9 @@
         ((w.viewsTotal) ? '<div class="b-views"><b>' + esc(t(w.viewsTotal.value)) + '</b><span>' + esc(t(w.viewsTotal.label)) +
           '</span><small>' + esc(t(w.viewsTotal.note)) + '</small></div>' : '') +
         ((w.stats || []).length ? '<div class="b-stats">' + w.stats.map(function (st) {
-          return '<div class="b-stat"><span class="b-sv">' + esc(st.value) + '</span><span class="b-sl">' + esc(t(st.label)) +
+          return '<div class="b-stat"><span class="b-sv">' + esc(t(st.value) || st.value) + '</span><span class="b-sl">' + esc(t(st.label)) +
             '</span><span class="b-ss">' + esc(t(st.sub)) + '</span></div>';
-        }).join('') + ((w.total) ? '<div class="b-total"><span>' + esc(t(w.total.label)) + '</span><b>' + esc(w.total.value) + '</b></div>' : '') + '</div>' : '') +
+        }).join('') + ((w.total) ? '<div class="b-total"><span>' + esc(t(w.total.label)) + '</span><b>' + esc(t(w.total.value) || w.total.value) + '</b></div>' : '') + '</div>' : '') +
         ((w.videos || []).length ? '<div class="b-vids">' + w.videos.map(function (v) {
           return '<a class="b-vid" href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(t(v.label)) + ' ↗</a>';
         }).join('') + '</div>' : '') +

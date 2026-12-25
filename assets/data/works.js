@@ -28,13 +28,13 @@ window.SM_WORKS = [
     viewsTotal: { value: { ar: "+423 ألف", en: "423k+" }, label: { ar: "مشاهدة", en: "views" },
       note: { ar: "مجموع مشاهدات المحتوى على فيسبوك وإنستجرام وتيك توك، بنفس طريقة عد فيسبوك", en: "Total content views across Facebook, Instagram and TikTok, counted the way Facebook counts" } },
     stats: [
-      { label: { ar: "تيك توك", en: "TikTok" }, value: "3,329", sub: { ar: "متابع · 2,869 لايك", en: "followers · 2,869 likes" } },
-      { label: { ar: "فيسبوك", en: "Facebook" }, value: "3,000", sub: { ar: "متابع · 100% recommend من 36 تقييم", en: "followers · 100% recommend from 36 reviews" } },
-      { label: { ar: "مشاهدات فيسبوك", en: "Facebook views" }, value: "حوالي 271 ألف", sub: { ar: "مجموع مشاهدات البوستات · حوالي 195 بوست", en: "total post views · about 195 posts" } },
-      { label: { ar: "مشاهدات إنستجرام", en: "Instagram views" }, value: "حوالي 107 ألف", sub: { ar: "مشاهدة على الريلز", en: "views on reels" } },
-      { label: { ar: "مشاهدات تيك توك", en: "TikTok views" }, value: "حوالي 44.6 ألف", sub: { ar: "مشاهدة في آخر 365 يوم · 2.1 ألف لايك", en: "views in the last 365 days · 2.1k likes" } }
+      { label: { ar: "تيك توك", en: "TikTok" }, value: { ar: "3,329", en: "3,329" }, sub: { ar: "متابع · 2,869 لايك", en: "followers · 2,869 likes" } },
+      { label: { ar: "فيسبوك", en: "Facebook" }, value: { ar: "3,000", en: "3,000" }, sub: { ar: "متابع · 100% recommend من 36 تقييم", en: "followers · 100% recommend from 36 reviews" } },
+      { label: { ar: "مشاهدات فيسبوك", en: "Facebook views" }, value: { ar: "حوالي 271 ألف", en: "about 271k" }, sub: { ar: "مجموع مشاهدات البوستات · حوالي 195 بوست", en: "total post views · about 195 posts" } },
+      { label: { ar: "مشاهدات إنستجرام", en: "Instagram views" }, value: { ar: "حوالي 107 ألف", en: "about 107k" }, sub: { ar: "مشاهدة على الريلز", en: "views on reels" } },
+      { label: { ar: "مشاهدات تيك توك", en: "TikTok views" }, value: { ar: "حوالي 44.6 ألف", en: "about 44.6k" }, sub: { ar: "مشاهدة في آخر 365 يوم · 2.1 ألف لايك", en: "views in the last 365 days · 2.1k likes" } }
     ],
-    total: { label: { ar: "إجمالي المتابعين", en: "Total followers" }, value: "6,329" },
+    total: { label: { ar: "إجمالي المتابعين", en: "Total followers" }, value: { ar: "6,329", en: "6,329" } },
     images: ["academy-banner.webp", "academy-kids.webp", "academy-coach.webp"]
   },
   {
@@ -58,13 +58,13 @@ window.SM_WORKS = [
     viewsTotal: { value: { ar: "+3 مليون", en: "3M+" }, label: { ar: "مشاهدة", en: "views" },
       note: { ar: "إجمالي المشاهدات على المنصات الخمسة", en: "total views across the five platforms" } },
     stats: [
-      { label: { ar: "يوتيوب", en: "YouTube" }, value: "1.8 مليون", sub: { ar: "مشاهدة", en: "views" } },
-      { label: { ar: "تيك توك", en: "TikTok" }, value: "597 ألف", sub: { ar: "مشاهدة", en: "views" } },
-      { label: { ar: "إنستجرام", en: "Instagram" }, value: "398 ألف", sub: { ar: "مشاهدة", en: "views" } },
-      { label: { ar: "فيسبوك", en: "Facebook" }, value: "255 ألف", sub: { ar: "مشاهدة", en: "views" } },
-      { label: { ar: "سناب شات", en: "Snapchat" }, value: "102 ألف", sub: { ar: "مشاهدة", en: "views" } }
+      { label: { ar: "يوتيوب", en: "YouTube" }, value: { ar: "1.8 مليون", en: "1.8M" }, sub: { ar: "مشاهدة", en: "views" } },
+      { label: { ar: "تيك توك", en: "TikTok" }, value: { ar: "597 ألف", en: "597k" }, sub: { ar: "مشاهدة", en: "views" } },
+      { label: { ar: "إنستجرام", en: "Instagram" }, value: { ar: "398 ألف", en: "398k" }, sub: { ar: "مشاهدة", en: "views" } },
+      { label: { ar: "فيسبوك", en: "Facebook" }, value: { ar: "255 ألف", en: "255k" }, sub: { ar: "مشاهدة", en: "views" } },
+      { label: { ar: "سناب شات", en: "Snapchat" }, value: { ar: "102 ألف", en: "102k" }, sub: { ar: "مشاهدة", en: "views" } }
     ],
-    total: { label: { ar: "إجمالي المتابعين", en: "Total followers" }, value: "10,624" },
+    total: { label: { ar: "إجمالي المتابعين", en: "Total followers" }, value: { ar: "10,624", en: "10,624" } },
     images: ["captain-champions.webp", "captain-hands.webp"]
   },
   {
