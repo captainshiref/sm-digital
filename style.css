@@ -222,3 +222,8 @@ footer a:hover{color:var(--gold2)}
 .skip:focus{inset-inline-start:12px;top:12px;background:var(--gold);color:#161006;padding:10px 14px;border-radius:8px;z-index:99}
 .lead2{font-size:1rem;color:var(--body);max-width:64ch}
 .divider{height:1px;background:var(--line);margin:52px 0 0}
+
+/* owner strip */
+.owner-strip{display:grid;gap:20px;align-items:center;border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--panel)}
+.owner-strip img{width:100%;max-width:260px;aspect-ratio:1;object-fit:cover;object-position:top center;border-radius:14px;border:1px solid var(--line)}
+@media (min-width:760px){.owner-strip{grid-template-columns:260px 1fr;gap:28px}}
