@@ -107,12 +107,71 @@
     var logList = logLimit === 'all' ? works : works.slice(0, 5);
     log.innerHTML = logList.map(function (w) {
       var cover = (w.images || [])[0];
-      return '<div class="log-row' + (cover ? '' : ' log-row--bare') + '">' +
+      var bits = '';
+      if (w.viewsTotal && w.viewsTotal.value) {
+        bits += '<b class="num" data-final="' + esc(t(w.viewsTotal.value)) + '">' + esc(t(w.viewsTotal.value)) + '</b>' +
+          '<span>' + esc(t(w.viewsTotal.label)) + '</span>';
+      }
+      if (w.total && w.total.value) {
+        bits += '<b class="num num2" data-final="' + esc(t(w.total.value) || w.total.value) + '">' + esc(t(w.total.value) || w.total.value) + '</b>' +
+          '<span>' + esc(t(w.total.label)) + '</span>';
+      }
+      return '<div class="log-row' + (cover ? '' : ' log-row--bare') + (bits ? ' log-row--num' : '') + '">' +
         (cover ? img(lb, cover, t(w.name), 160, 120) : '') +
         '<div class="log-main"><b>' + esc(t(w.name)) + '</b><span>' + esc(meta(w)) + '</span></div>' +
-        '<div class="log-what">' + esc(t(w.what)) + '</div></div>';
+        '<div class="log-what">' + esc(t(w.what)) + '</div>' +
+        (bits ? '<div class="log-num">' + bits + '</div>' : '') + '</div>';
     }).join('');
   }
+
+  // ---------- number count-up ----------
+  (function () {
+    var nums = document.querySelectorAll('.num[data-final]');
+    if (!nums.length) return;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window) || !window.requestAnimationFrame) return;
+
+    function run(el) {
+      var final = el.getAttribute('data-final');
+      var m = final.match(/[0-9][0-9,\.]*/);
+      if (!m) return;
+      var core = m[0];
+      var at = final.indexOf(core);
+      var prefix = final.slice(0, at), suffix = final.slice(at + core.length);
+      var dec = (core.split('.')[1] || '').length;
+      var grouping = core.indexOf(',') > -1;
+      var target = parseFloat(core.replace(/,/g, ''));
+      if (!isFinite(target)) return;
+
+      function fmt(v) {
+        var out = dec ? v.toFixed(dec) : String(Math.round(v));
+        if (grouping) {
+          var parts = out.split('.');
+          parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+          out = parts.join('.');
+        }
+        return prefix + out + suffix;
+      }
+
+      var dur = target > 1000 ? 1500 : 1100, t0 = null;
+      el.textContent = fmt(0);
+      function step(ts) {
+        if (t0 === null) t0 = ts;
+        var p = Math.min(1, (ts - t0) / dur);
+        var e = 1 - Math.pow(1 - p, 3);
+        el.textContent = p < 1 ? fmt(target * e) : final;
+        if (p < 1) window.requestAnimationFrame(step);
+      }
+      window.requestAnimationFrame(step);
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { io.unobserve(en.target); run(en.target); }
+      });
+    }, { threshold: 0.5 });
+    Array.prototype.forEach.call(nums, function (n) { io.observe(n); });
+  })();
 
   // ---------- mobile nav ----------
   var burger = document.getElementById('burger');
