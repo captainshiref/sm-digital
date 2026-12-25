@@ -103,7 +103,7 @@
           '<select id="rf-service" name="service">' + opts + '</select>' +
           '<span class="rf-err" data-err="service"></span>' +
           '<label for="rf-details">' + T.details + '</label>' +
-          '<textarea id="rf-details" name="details" rows="4" placeholder="' + T.detailsPh + '"></textarea>' +
+          '<textarea id="rf-details" name="details" rows="3" placeholder="' + T.detailsPh + '"></textarea>' +
           '<span class="rf-err" data-err="details"></span>' +
           '<label for="rf-budget">' + T.budget + ' <span class="rf-opt">' + T.optional + '</span></label>' +
           '<input id="rf-budget" name="budget" type="text" placeholder="' + T.budgetPh + '">' +
