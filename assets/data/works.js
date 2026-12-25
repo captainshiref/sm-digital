@@ -25,13 +25,14 @@ window.SM_WORKS = [
     },
     result: { ar: "", en: "" },
     note: { ar: "الكابتن بدأ لها الدعاية من الصفر.", en: "The captain started its promotion from zero." },
-    viewsTotal: { value: { ar: "+151 ألف", en: "151k+" }, label: { ar: "مشاهدة", en: "views" },
-      note: { ar: "إنستجرام · تيك توك · فيسبوك (فيسبوك لسه بيتبعت)", en: "Instagram · TikTok · Facebook (Facebook still to come)" } },
+    viewsTotal: { value: { ar: "+423 ألف", en: "423k+" }, label: { ar: "مشاهدة", en: "views" },
+      note: { ar: "مجموع مشاهدات المحتوى على فيسبوك وإنستجرام وتيك توك، بنفس طريقة عد فيسبوك", en: "Total content views across Facebook, Instagram and TikTok, counted the way Facebook counts" } },
     stats: [
       { label: { ar: "تيك توك", en: "TikTok" }, value: "3,329", sub: { ar: "متابع · 2,869 لايك", en: "followers · 2,869 likes" } },
       { label: { ar: "فيسبوك", en: "Facebook" }, value: "3,000", sub: { ar: "متابع · 100% recommend من 36 تقييم", en: "followers · 100% recommend from 36 reviews" } },
-      { label: { ar: "مشاهدات تيك توك", en: "TikTok views" }, value: "44.6 ألف", sub: { ar: "مشاهدة في آخر 365 يوم · 2.1 ألف لايك", en: "views in the last 365 days · 2.1k likes" } },
-      { label: { ar: "إنستجرام", en: "Instagram" }, value: "107 ألف", sub: { ar: "مشاهدة على الريلز", en: "views on reels" } }
+      { label: { ar: "مشاهدات فيسبوك", en: "Facebook views" }, value: "حوالي 271 ألف", sub: { ar: "مجموع مشاهدات البوستات · حوالي 195 بوست", en: "total post views · about 195 posts" } },
+      { label: { ar: "مشاهدات إنستجرام", en: "Instagram views" }, value: "حوالي 107 ألف", sub: { ar: "مشاهدة على الريلز", en: "views on reels" } },
+      { label: { ar: "مشاهدات تيك توك", en: "TikTok views" }, value: "حوالي 44.6 ألف", sub: { ar: "مشاهدة في آخر 365 يوم · 2.1 ألف لايك", en: "views in the last 365 days · 2.1k likes" } }
     ],
     total: { label: { ar: "إجمالي المتابعين", en: "Total followers" }, value: "6,329" },
     images: ["academy-banner.webp", "academy-kids.webp", "academy-coach.webp"]
