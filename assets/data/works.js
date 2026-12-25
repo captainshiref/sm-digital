@@ -67,7 +67,7 @@ window.SM_WORKS = [
     problem: { ar: "", en: "" },
     solution: { ar: "", en: "" },
     result: { ar: "", en: "" },
-    note: { ar: "اشتغلنا مع المعرض 3 شهور: تصوير، مونتاج، وإدارة المحتوى. فيديوهين على تيك توك، واحد فيهم 100 ألف مشاهدة والتاني 58 ألف.", en: "We worked with the showroom for 3 months: filming, editing and content management. Two TikTok videos, one at 100k views and the other at 58k." },
+    note: { ar: "في 3 شهور: زيادة حوالي 2,000–2,500 متابع على صفحة المعرض، وفيديوهين على تيك توك (100 ألف و58 ألف مشاهدة). الشغل: تصوير، مونتاج، وإدارة المحتوى.", en: "In 3 months: about 2,000–2,500 new followers on the showroom page, and two TikTok videos (100k and 58k views). The work: filming, editing and content management." },
     videos: [
       { label: { ar: "فيديو تيك توك", en: "TikTok video" }, url: "https://www.tiktok.com/@eljokermotorcycle/video/7632632521464745237" },
       { label: { ar: "فيديو تيك توك", en: "TikTok video" }, url: "https://www.tiktok.com/@eljokermotorcycle/video/7633781554384293141" }
