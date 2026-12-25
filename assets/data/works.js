@@ -57,6 +57,7 @@ window.SM_WORKS = [
     result: { ar: "", en: "" },
     viewsTotal: { value: { ar: "+3 مليون", en: "3M+" }, label: { ar: "مشاهدة", en: "views" },
       note: { ar: "إجمالي المشاهدات على المنصات الخمسة", en: "total views across the five platforms" } },
+    statsLine: true,
     stats: [
       { label: { ar: "يوتيوب", en: "YouTube" }, value: { ar: "1.8 مليون", en: "1.8M" }, sub: { ar: "مشاهدة", en: "views" } },
       { label: { ar: "تيك توك", en: "TikTok" }, value: { ar: "597 ألف", en: "597k" }, sub: { ar: "مشاهدة", en: "views" } },
