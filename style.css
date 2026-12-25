@@ -302,3 +302,9 @@ footer a:hover{color:var(--gold2)}
   border-top:1px dashed rgba(201,150,47,.35);padding-top:8px}
 .b-total span{font-size:.78rem;font-weight:700;color:var(--text)}
 .b-total b{font-family:var(--font-en);font-size:1.05rem;color:var(--gold2);direction:ltr}
+
+.b-views{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:14px 0 0;padding:12px 14px;
+  border:1px solid rgba(201,150,47,.35);background:rgba(201,150,47,.07);border-radius:12px}
+.b-views b{font-family:var(--font-en);font-size:1.5rem;font-weight:800;color:var(--gold2);direction:ltr;line-height:1}
+.b-views span{font-size:.9rem;font-weight:700;color:var(--text)}
+.b-views small{flex-basis:100%;font-size:.72rem;color:var(--muted);margin-top:2px}

@@ -25,6 +25,8 @@ window.SM_WORKS = [
     },
     result: { ar: "", en: "" },
     note: { ar: "الكابتن بدأ لها الدعاية من الصفر.", en: "The captain started its promotion from zero." },
+    viewsTotal: { value: { ar: "+151 ألف", en: "151k+" }, label: { ar: "مشاهدة", en: "views" },
+      note: { ar: "إنستجرام · تيك توك · فيسبوك (فيسبوك لسه بيتبعت)", en: "Instagram · TikTok · Facebook (Facebook still to come)" } },
     stats: [
       { label: { ar: "تيك توك", en: "TikTok" }, value: "3,329", sub: { ar: "متابع · 2,869 لايك", en: "followers · 2,869 likes" } },
       { label: { ar: "فيسبوك", en: "Facebook" }, value: "3,000", sub: { ar: "متابع · 100% recommend من 36 تقييم", en: "followers · 100% recommend from 36 reviews" } },

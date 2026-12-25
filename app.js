@@ -51,6 +51,8 @@
         '<p class="b-meta">' + esc(meta(w)) + '</p>' +
         '<p class="b-what">' + esc(t(w.what)) + '</p>' +
         (w.pending ? '<p class="b-note">[' + T.miss + '] ' + T.pendingBrand + '</p>' : res) +
+        ((w.viewsTotal) ? '<div class="b-views"><b>' + esc(t(w.viewsTotal.value)) + '</b><span>' + esc(t(w.viewsTotal.label)) +
+          '</span><small>' + esc(t(w.viewsTotal.note)) + '</small></div>' : '') +
         ((w.stats || []).length ? '<div class="b-stats">' + w.stats.map(function (st) {
           return '<div class="b-stat"><span class="b-sv">' + esc(st.value) + '</span><span class="b-sl">' + esc(t(st.label)) +
             '</span><span class="b-ss">' + esc(t(st.sub)) + '</span></div>';
