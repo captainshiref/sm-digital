@@ -1,5 +1,103 @@
-/* SM Digital Marketing — small interactions */
+/* SM Digital Marketing — interactions + work rendering */
 (function () {
+  var lang = (document.documentElement.lang === 'en') ? 'en' : 'ar';
+  var T = {
+    ar: {
+      problem: 'المشكلة', solution: 'الحل', result: 'النتيجة', ongoing: 'شغل مستمر',
+      event: 'تغطية حدث', miss: 'بيانات ناقصة', noimg: 'مكان الصورة',
+      missBody: 'الاسم والمكان والتاريخ بين قوسين مستنيين تأكيد من الكابتن. مبنكتبش أسماء عملاء أو تواريخ من عندنا.',
+      pendingBrand: 'براند شغالين معاه دلوقتي. الاسم والنتيجة بين قوسين مستنيين من الكابتن.',
+      pendingEvent: 'الحدث ده اتغطى. الاسم والمكان والتاريخ بين قوسين لحد ما الكابتن يأكد إن الاسم ينشر.'
+    },
+    en: {
+      problem: 'Problem', solution: 'What we did', result: 'Result', ongoing: 'Ongoing',
+      event: 'Event coverage', miss: 'Missing details', noimg: 'image slot',
+      missBody: 'Names, places and dates in brackets are waiting on the captain. We do not put client names or dates in ourselves.',
+      pendingBrand: 'A brand we currently work with. The name and result in brackets are waiting on the captain.',
+      pendingEvent: 'This event was covered. Name, place and date stay in brackets until the captain confirms they can be published.'
+    }
+  }[lang];
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function t(o) { return o ? (o[lang] || o.ar || '') : ''; }
+  function img(base, file, alt, w, h) {
+    return '<img src="' + base + file + '" alt="' + esc(alt) + '" width="' + (w || 800) + '" height="' + (h || 600) +
+      '" loading="lazy" decoding="async">';
+  }
+  function meta(w) {
+    return [t(w.field), t(w.place), t(w.date)].filter(function (x) { return x; }).join(' · ');
+  }
+
+  var works = (window.SM_WORKS || []);
+
+  // ---------- brand cards (ongoing work) ----------
+  var brands = document.getElementById('works-brand');
+  if (brands && works.length) {
+    var bb = brands.getAttribute('data-img') || '';
+    brands.innerHTML = works.filter(function (w) { return w.group === 'brand'; }).map(function (w) {
+      var cover = (w.images || [])[0];
+      var res = (w.result && (w.result.ar || w.result.en))
+        ? '<div class="b-result"><b>' + esc(t(w.result)) + '</b><span>' + esc(t(w.resultNote)) + '</span></div>'
+        : '<p class="b-note">' + esc(t(w.note) || T.pendingBrand) + '</p>';
+      return '<article class="b-card" id="w-' + esc(w.id) + '">' +
+        '<div class="b-media">' + (cover ? img(bb, cover, t(w.name), 800, 600) : '<span class="b-ph">' + T.noimg + '</span>') +
+        '<span class="b-tag">' + T.ongoing + '</span></div>' +
+        '<div class="b-body">' +
+        '<h3>' + esc(t(w.name)) + '</h3>' +
+        '<p class="b-meta">' + esc(meta(w)) + '</p>' +
+        '<p class="b-what">' + esc(t(w.what)) + '</p>' +
+        (w.pending ? '<p class="b-note">[' + T.miss + '] ' + T.pendingBrand + '</p>' : res) +
+        '</div></article>';
+    }).join('');
+  }
+
+  // ---------- event rows (one-off coverage) ----------
+  var events = document.getElementById('works-event');
+  if (events && works.length) {
+    var eb = events.getAttribute('data-img') || '';
+    events.innerHTML = works.filter(function (w) { return w.group === 'event'; }).map(function (w) {
+      var cover = (w.images || [])[0];
+      return '<article class="e-row" id="w-' + esc(w.id) + '">' +
+        (cover ? img(eb, cover, t(w.name), 400, 300) : '<span class="e-ph">' + T.noimg + '</span>') +
+        '<div class="e-main"><b>' + esc(t(w.name)) + '</b>' +
+        '<span>' + esc([t(w.place), t(w.date)].filter(function (x) { return x; }).join(' · ')) + '</span>' +
+        ((w.pending || w.detailsPending) ? '<em>[' + T.miss + ']</em>' : '') + '</div>' +
+        '<div class="e-what">' + esc(t(w.what)) + '</div>' +
+        '</article>';
+    }).join('');
+  }
+
+  // ---------- small cards (home samples) ----------
+  var samples = document.getElementById('samples');
+  if (samples && works.length) {
+    var sb = samples.getAttribute('data-img') || '';
+    samples.innerHTML = works.filter(function (w) { return w.group === 'brand'; }).slice(0, 3).map(function (w) {
+      var cover = (w.images || [])[0];
+      return '<a class="work-card" href="' + (samples.getAttribute('data-link') || 'work/') + '">' +
+        (cover ? img(sb, cover, t(w.name)) : '') +
+        '<div class="body"><span class="tagline">' + esc(t(w.field)) + '</span>' +
+        '<h3>' + esc(t(w.name)) + '</h3><p>' + esc(t(w.what)) + '</p></div></a>';
+    }).join('');
+  }
+
+  // ---------- log rows (home) ----------
+  var log = document.getElementById('worklog');
+  if (log && works.length) {
+    var lb = log.getAttribute('data-img') || '';
+    log.innerHTML = works.slice(0, 5).map(function (w) {
+      var cover = (w.images || [])[0];
+      return '<div class="log-row">' +
+        (cover ? img(lb, cover, t(w.name), 160, 120) : '<span class="log-ph">' + T.noimg + '</span>') +
+        '<div class="log-main"><b>' + esc(t(w.name)) + '</b><span>' + esc(meta(w)) + '</span></div>' +
+        '<div class="log-what">' + esc(t(w.what)) + '</div></div>';
+    }).join('');
+  }
+
+  // ---------- mobile nav ----------
   var burger = document.getElementById('burger');
   var mnav = document.getElementById('mnav');
   if (burger && mnav) {
@@ -12,27 +110,28 @@
     });
   }
 
-  // Contact form -> WhatsApp
+  // ---------- contact form -> WhatsApp ----------
   var form = document.getElementById('reqForm');
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var get = function (id) {
-        var el = document.getElementById(id);
-        return el ? el.value.trim() : '';
-      };
-      var name = get('f-name');
-      var biz = get('f-biz');
-      var service = get('f-service');
-      var details = get('f-details');
-      var lines = [];
-      if (name) lines.push('الاسم: ' + name);
-      if (biz) lines.push('النشاط: ' + biz);
-      if (service) lines.push('الخدمة: ' + service);
-      if (details) lines.push('التفاصيل: ' + details);
-      var text = 'السلام عليكم، عايز أطلب خدمة من SM Digital Marketing.\n' + lines.join('\n');
-      var url = 'https://wa.me/201118939325?text=' + encodeURIComponent(text);
-      window.open(url, '_blank', 'noopener');
+      var get = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+      var name = get('f-name'), biz = get('f-biz'), service = get('f-service'), details = get('f-details');
+      var lines = [], text;
+      if (lang === 'en') {
+        if (name) lines.push('Name: ' + name);
+        if (biz) lines.push('Business: ' + biz);
+        if (service) lines.push('Service: ' + service);
+        if (details) lines.push('Details: ' + details);
+        text = 'Hello SM Digital Marketing, I would like to request a service.\n' + lines.join('\n');
+      } else {
+        if (name) lines.push('الاسم: ' + name);
+        if (biz) lines.push('النشاط: ' + biz);
+        if (service) lines.push('الخدمة: ' + service);
+        if (details) lines.push('التفاصيل: ' + details);
+        text = 'السلام عليكم، عايز أطلب خدمة من SM Digital Marketing.\n' + lines.join('\n');
+      }
+      window.open('https://wa.me/201118939325?text=' + encodeURIComponent(text), '_blank', 'noopener');
     });
   }
 })();
