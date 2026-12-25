@@ -103,7 +103,9 @@
   var log = document.getElementById('worklog');
   if (log && works.length) {
     var lb = log.getAttribute('data-img') || '';
-    log.innerHTML = works.slice(0, 5).map(function (w) {
+    var logLimit = log.getAttribute('data-limit');
+    var logList = logLimit === 'all' ? works : works.slice(0, 5);
+    log.innerHTML = logList.map(function (w) {
       var cover = (w.images || [])[0];
       return '<div class="log-row' + (cover ? '' : ' log-row--bare') + '">' +
         (cover ? img(lb, cover, t(w.name), 160, 120) : '') +
