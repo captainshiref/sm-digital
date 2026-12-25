@@ -51,6 +51,9 @@
         '<p class="b-meta">' + esc(meta(w)) + '</p>' +
         '<p class="b-what">' + esc(t(w.what)) + '</p>' +
         (w.pending ? '<p class="b-note">[' + T.miss + '] ' + T.pendingBrand + '</p>' : res) +
+        ((w.videos || []).length ? '<div class="b-vids">' + w.videos.map(function (v) {
+          return '<a class="b-vid" href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(t(v.label)) + ' ↗</a>';
+        }).join('') + '</div>' : '') +
         '</div></article>';
     }).join('');
   }

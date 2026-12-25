@@ -63,7 +63,11 @@ window.SM_WORKS = [
     problem: { ar: "", en: "" },
     solution: { ar: "", en: "" },
     result: { ar: "", en: "" },
-    note: { ar: "اشتغلنا مع المعرض 3 شهور، وحققنا نتايج مرضية في المبيعات وعلى السوشيال ميديا (فيديوهات).", en: "We worked with the showroom for 3 months, with satisfying results in sales and on social media (videos)." },
+    note: { ar: "اشتغلنا مع المعرض 3 شهور: تصوير، مونتاج، وإدارة المحتوى. فيديوهين على تيك توك، واحد فيهم 100 ألف مشاهدة والتاني 58 ألف.", en: "We worked with the showroom for 3 months: filming, editing and content management. Two TikTok videos, one at 100k views and the other at 58k." },
+    videos: [
+      { label: { ar: "فيديو تيك توك", en: "TikTok video" }, url: "https://www.tiktok.com/@eljokermotorcycle/video/7632632521464745237" },
+      { label: { ar: "فيديو تيك توك", en: "TikTok video" }, url: "https://www.tiktok.com/@eljokermotorcycle/video/7633781554384293141" }
+    ],
     images: []
   },
   {
