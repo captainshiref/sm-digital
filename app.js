@@ -67,6 +67,7 @@
         '<span>' + esc([t(w.place), t(w.date)].filter(function (x) { return x; }).join(' · ')) + '</span>' +
         ((w.pending || w.detailsPending) ? '<em>[' + T.miss + ']</em>' : '') + '</div>' +
         '<div class="e-what">' + esc(t(w.what)) + '</div>' +
+        ((w.images || []).length > 1 ? '<div class="e-gal">' + w.images.map(function (f) { return img(eb, f, t(w.name), 400, 300); }).join('') + '</div>' : '') +
         '</article>';
     }).join('');
   }
