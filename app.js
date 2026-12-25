@@ -54,7 +54,7 @@
         ((w.stats || []).length ? '<div class="b-stats">' + w.stats.map(function (st) {
           return '<div class="b-stat"><span class="b-sv">' + esc(st.value) + '</span><span class="b-sl">' + esc(t(st.label)) +
             '</span><span class="b-ss">' + esc(t(st.sub)) + '</span></div>';
-        }).join('') + '</div>' : '') +
+        }).join('') + ((w.total) ? '<div class="b-total"><span>' + esc(t(w.total.label)) + '</span><b>' + esc(w.total.value) + '</b></div>' : '') + '</div>' : '') +
         ((w.videos || []).length ? '<div class="b-vids">' + w.videos.map(function (v) {
           return '<a class="b-vid" href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(t(v.label)) + ' ↗</a>';
         }).join('') + '</div>' : '') +

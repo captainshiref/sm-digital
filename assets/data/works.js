@@ -27,8 +27,11 @@ window.SM_WORKS = [
     note: { ar: "الكابتن بدأ لها الدعاية من الصفر.", en: "The captain started its promotion from zero." },
     stats: [
       { label: { ar: "تيك توك", en: "TikTok" }, value: "3,329", sub: { ar: "متابع · 2,869 لايك", en: "followers · 2,869 likes" } },
-      { label: { ar: "فيسبوك", en: "Facebook" }, value: "3,000", sub: { ar: "متابع · 100% recommend من 36 تقييم", en: "followers · 100% recommend from 36 reviews" } }
+      { label: { ar: "فيسبوك", en: "Facebook" }, value: "3,000", sub: { ar: "متابع · 100% recommend من 36 تقييم", en: "followers · 100% recommend from 36 reviews" } },
+      { label: { ar: "مشاهدات تيك توك", en: "TikTok views" }, value: "44.6 ألف", sub: { ar: "مشاهدة في آخر 365 يوم · 2.1 ألف لايك", en: "views in the last 365 days · 2.1k likes" } },
+      { label: { ar: "إنستجرام", en: "Instagram" }, value: "107 ألف", sub: { ar: "مشاهدة على الريلز", en: "views on reels" } }
     ],
+    total: { label: { ar: "إجمالي المتابعين", en: "Total followers" }, value: "6,329" },
     images: ["academy-banner.webp", "academy-kids.webp", "academy-coach.webp"]
   },
   {
