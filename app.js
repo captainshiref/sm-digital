@@ -42,7 +42,7 @@
       var cover = (w.images || [])[0];
       var res = (w.result && (w.result.ar || w.result.en))
         ? '<div class="b-result"><b>' + esc(t(w.result)) + '</b><span>' + esc(t(w.resultNote)) + '</span></div>'
-        : '<p class="b-note">' + esc(t(w.note) || T.pendingBrand) + '</p>';
+        : (t(w.note) ? '<p class="b-note">' + esc(t(w.note)) + '</p>' : '');
       return '<article class="b-card' + (cover ? '' : ' b-card--bare') + '" id="w-' + esc(w.id) + '">' +
         (cover ? '<div class="b-media">' + img(bb, cover, t(w.name), 800, 600) +
           '<span class="b-tag">' + T.ongoing + '</span></div>' : '') +
