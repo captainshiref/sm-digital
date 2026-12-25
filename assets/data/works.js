@@ -70,16 +70,16 @@ window.SM_WORKS = [
     id: "rma",
     group: "event",
     pending: false,
-    name: { ar: "الدورة التأسيسية الأولى — الاتحاد الدولي للفنون القتالية الواقعية (RMA)", en: "Inaugural Course — World Real Martial Art Federation (RMA)" },
+    name: { ar: "الدورة التأسيسية لفن القتال الواقعي (RMA)", en: "Inaugural Course for Real Martial Art (RMA)" },
     field: { ar: "دورة تدريبية · تصميم", en: "Training course · design" },
-    place: { ar: "نادي النشاط الرياضي، شبرا / روض الفرج", en: "Sports Activity Club, Shubra / Rod El Farag" },
+    place: { ar: "شبرا مصر", en: "Shubra, Cairo" },
     date: { ar: "4–5 ديسمبر 2026", en: "4–5 December 2026" },
-    what: { ar: "تصميم", en: "Design" },
+    what: { ar: "تصميم كوفرات الصور", en: "Photo cover design" },
     problem: { ar: "", en: "" },
     solution: { ar: "", en: "" },
     result: { ar: "", en: "" },
-    note: { ar: "تصميم بوستر الإعلان + تصميم كوفرات صور الدورة.", en: "Poster design plus cover designs for the course photos." },
-    images: ["rma-6.webp", "rma-1.webp", "rma-2.webp", "rma-3.webp", "rma-4.webp", "rma-5.webp"]
+    note: { ar: "كوفرات مصممة على صور الدورة، والتسليم كان لكابتن طارق فاندوم مسؤول الدورة.", en: "Covers designed on the course photos, delivered to Captain Tarek Fandom, who ran the course." },
+    images: ["rma-1.webp", "rma-2.webp", "rma-3.webp", "rma-4.webp", "rma-5.webp"]
   },
   {
     id: "events",
