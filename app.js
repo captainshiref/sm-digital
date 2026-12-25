@@ -43,10 +43,11 @@
       var res = (w.result && (w.result.ar || w.result.en))
         ? '<div class="b-result"><b>' + esc(t(w.result)) + '</b><span>' + esc(t(w.resultNote)) + '</span></div>'
         : '<p class="b-note">' + esc(t(w.note) || T.pendingBrand) + '</p>';
-      return '<article class="b-card" id="w-' + esc(w.id) + '">' +
-        '<div class="b-media">' + (cover ? img(bb, cover, t(w.name), 800, 600) : '<span class="b-ph">' + T.noimg + '</span>') +
-        '<span class="b-tag">' + T.ongoing + '</span></div>' +
+      return '<article class="b-card' + (cover ? '' : ' b-card--bare') + '" id="w-' + esc(w.id) + '">' +
+        (cover ? '<div class="b-media">' + img(bb, cover, t(w.name), 800, 600) +
+          '<span class="b-tag">' + T.ongoing + '</span></div>' : '') +
         '<div class="b-body">' +
+        (cover ? '' : '<span class="b-tag b-tag--in">' + T.ongoing + '</span>') +
         '<h3>' + esc(t(w.name)) + '</h3>' +
         '<p class="b-meta">' + esc(meta(w)) + '</p>' +
         '<p class="b-what">' + esc(t(w.what)) + '</p>' +
@@ -70,14 +71,14 @@
     var eb = events.getAttribute('data-img') || '';
     events.innerHTML = works.filter(function (w) { return w.group === 'event'; }).map(function (w) {
       var cover = (w.images || [])[0];
-      return '<article class="e-row" id="w-' + esc(w.id) + '">' +
-        (cover ? img(eb, cover, t(w.name), 400, 300) : '<span class="e-ph">' + T.noimg + '</span>') +
+      return '<article class="e-row' + (cover ? '' : ' e-row--bare') + '" id="w-' + esc(w.id) + '">' +
+        (cover ? img(eb, cover, t(w.name), 400, 300) : '') +
         '<div class="e-main"><b>' + esc(t(w.name)) + '</b>' +
         (((w.events || []).length) ?
           w.events.map(function (ev) {
             return '<span class="e-ev">' + esc(t(ev.name)) + ' — ' + esc(t(ev.place)) + '</span>';
           }).join('')
-          : '<span>' + esc([t(w.place), t(w.date)].filter(function (x) { return x; }).join(' · ')) + '</span>') +
+          : (function () { var m = [t(w.place), t(w.date)].filter(function (x) { return x; }).join(' · '); return m ? '<span>' + esc(m) + '</span>' : ''; })()) +
         ((w.pending || w.detailsPending) ? '<em>[' + T.miss + ']</em>' : '') + '</div>' +
         '<div class="e-what">' + esc(t(w.what)) + '</div>' +
         ((w.images || []).length > 1 ? '<div class="e-gal">' + w.images.map(function (f) { return img(eb, f, t(w.name), 400, 300); }).join('') + '</div>' : '') +
@@ -104,8 +105,8 @@
     var lb = log.getAttribute('data-img') || '';
     log.innerHTML = works.slice(0, 5).map(function (w) {
       var cover = (w.images || [])[0];
-      return '<div class="log-row">' +
-        (cover ? img(lb, cover, t(w.name), 160, 120) : '<span class="log-ph">' + T.noimg + '</span>') +
+      return '<div class="log-row' + (cover ? '' : ' log-row--bare') + '">' +
+        (cover ? img(lb, cover, t(w.name), 160, 120) : '') +
         '<div class="log-main"><b>' + esc(t(w.name)) + '</b><span>' + esc(meta(w)) + '</span></div>' +
         '<div class="log-what">' + esc(t(w.what)) + '</div></div>';
     }).join('');

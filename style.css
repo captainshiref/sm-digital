@@ -309,3 +309,8 @@ footer a:hover{color:var(--gold2)}
 .b-views b{font-family:var(--font-en);font-size:1.5rem;font-weight:800;color:var(--gold2);direction:ltr;line-height:1}
 .b-views span{font-size:.9rem;font-weight:700;color:var(--text)}
 .b-views small{flex-basis:100%;font-size:.72rem;color:var(--muted);margin-top:2px}
+
+.b-tag--in{position:static;align-self:flex-start;margin-bottom:2px}
+.e-row--bare{grid-template-columns:1fr auto}
+.log-row--bare{grid-template-columns:1fr auto}
+@media (max-width:560px){.e-row--bare{grid-template-columns:1fr;grid-template-areas:"main" "what"}}
