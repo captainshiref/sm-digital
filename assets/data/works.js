@@ -54,11 +54,17 @@ window.SM_WORKS = [
       ar: "بنينا البراند من الأول: ريلز ومونتاج للمحتوى التدريبي، تصوير البطولات والمعسكرات، وإدارة المحتوى والنشر كل أسبوع.",
       en: "We built the brand from the start: reels and editing for training content, filming championships and camps, and managing content and publishing every week."
     },
-    result: { ar: "1,074,243", en: "1,074,243" },
-    resultNote: {
-      ar: "إجمالي المشاهدات على المحتوى اللي عملناه من الصفر، مجموع اللي كل منصة بتعلنه (فيسبوك وإنستجرام وتيك توك ويوتيوب).",
-      en: "total views on content we built from zero, as reported by each platform (Facebook, Instagram, TikTok, YouTube)."
-    },
+    result: { ar: "", en: "" },
+    viewsTotal: { value: { ar: "+3 مليون", en: "3M+" }, label: { ar: "مشاهدة", en: "views" },
+      note: { ar: "إجمالي المشاهدات على المنصات الخمسة", en: "total views across the five platforms" } },
+    stats: [
+      { label: { ar: "يوتيوب", en: "YouTube" }, value: "1.8 مليون", sub: { ar: "مشاهدة", en: "views" } },
+      { label: { ar: "تيك توك", en: "TikTok" }, value: "597 ألف", sub: { ar: "مشاهدة", en: "views" } },
+      { label: { ar: "إنستجرام", en: "Instagram" }, value: "398 ألف", sub: { ar: "مشاهدة", en: "views" } },
+      { label: { ar: "فيسبوك", en: "Facebook" }, value: "155 ألف", sub: { ar: "مشاهدة", en: "views" } },
+      { label: { ar: "سناب شات", en: "Snapchat" }, value: "102 ألف", sub: { ar: "مشاهدة", en: "views" } }
+    ],
+    total: { label: { ar: "إجمالي المتابعين", en: "Total followers" }, value: "10,624" },
     images: ["captain-champions.webp", "captain-hands.webp"]
   },
   {
