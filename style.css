@@ -321,3 +321,31 @@ footer a:hover{color:var(--gold2)}
 .e-row--bare{grid-template-columns:1fr auto}
 .log-row--bare{grid-template-columns:1fr auto}
 @media (max-width:560px){.e-row--bare{grid-template-columns:1fr;grid-template-areas:"main" "what"}}
+
+/* ---------- request form ---------- */
+body.rf-open{overflow:hidden}
+.rf-modal{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:18px}
+.rf-modal[hidden]{display:none}
+.rf-back{position:absolute;inset:0;background:rgba(4,7,13,.78);backdrop-filter:blur(6px)}
+.rf-box{position:relative;z-index:1;width:100%;max-width:520px;max-height:92vh;overflow:auto;
+  background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:26px 24px 22px;
+  box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.rf-box h2{font-size:1.35rem;margin:0 0 6px}
+.rf-box .rf-sub{font-size:.9rem;color:var(--muted);margin:0 0 18px}
+.rf-x{position:absolute;top:10px;inset-inline-end:12px;background:none;border:0;color:var(--muted);
+  font-size:1.7rem;line-height:1;cursor:pointer;padding:4px 8px}
+.rf-x:hover{color:var(--gold2)}
+.rf-box label{display:block;font-size:.85rem;color:var(--text);margin:14px 0 6px;font-weight:600}
+.rf-box .rf-opt{color:var(--muted);font-weight:400}
+.rf-box input,.rf-box select,.rf-box textarea{
+  width:100%;background:var(--bg2);color:var(--text);border:1px solid var(--line2);border-radius:10px;
+  padding:11px 13px;font-family:inherit;font-size:.95rem;line-height:1.6}
+.rf-box textarea{resize:vertical;min-height:96px}
+.rf-box input:focus,.rf-box select:focus,.rf-box textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+.rf-box .rf-bad{border-color:#e0674f}
+.rf-err{display:block;min-height:16px;font-size:.78rem;color:#e88b74;margin-top:4px}
+.rf-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.rf-actions .btn{flex:1 1 180px;justify-content:center}
+.rf-live{margin-top:12px;font-size:.85rem;color:var(--gold2)}
+.rf-live a{text-decoration:underline}
+@media (max-width:520px){.rf-box{padding:22px 18px 18px}.rf-box h2{font-size:1.2rem}}
