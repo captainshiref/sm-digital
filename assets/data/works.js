@@ -24,6 +24,7 @@ window.SM_WORKS = [
       en: "We took over the content: championship and event coverage filmed and edited, weekly team content, and posters and championship posts in one consistent look."
     },
     result: { ar: "", en: "" },
+    note: { ar: "الكابتن بدأ لها الدعاية من الصفر.", en: "The captain started its promotion from zero." },
     images: ["academy-banner.webp", "academy-kids.webp", "academy-coach.webp"]
   },
   {
@@ -53,8 +54,8 @@ window.SM_WORKS = [
   {
     id: "showroom",
     group: "brand",
-    pending: true,
-    name: { ar: "[اسم معرض الموتوسيكلات]", en: "[Motorbike showroom name]" },
+    pending: false,
+    name: { ar: "معرض الجوكر لتجارة الموتوسيكلات", en: "Al Joker Motorcycle Trading" },
     field: { ar: "معرض موتوسيكلات", en: "Motorbike showroom" },
     place: { ar: "[المكان]", en: "[Place]" },
     date: { ar: "", en: "" },
