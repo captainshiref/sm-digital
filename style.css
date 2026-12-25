@@ -252,7 +252,14 @@ footer a:hover{color:var(--gold2)}
 
 /* brand cards */
 .brand-grid{display:grid;gap:14px;align-items:stretch}
-@media (min-width:760px){.brand-grid{grid-template-columns:1fr 1fr}.brand-grid .b-card:first-child{grid-row:span 2}}
+@media (min-width:760px){
+  .brand-grid{grid-template-columns:1fr 1fr}
+  .brand-grid .b-card:nth-child(3){grid-column:1/-1}
+  .brand-grid .b-card:nth-child(3) .b-body{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:18px 22px}
+  .brand-grid .b-card:nth-child(3) .b-note{flex:1 1 340px;margin:0}
+  .brand-grid .b-card:nth-child(3) .b-vids{margin:0;margin-inline-start:auto}
+  .brand-grid .b-card:nth-child(3) .b-tag--in{align-self:center;margin:0}
+}
 .b-card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--panel);display:flex;flex-direction:column}
 .b-media{position:relative}
 .b-media img{width:100%;aspect-ratio:4/3;max-height:290px;object-fit:cover}
