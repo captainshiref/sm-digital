@@ -61,7 +61,7 @@ window.SM_WORKS = [
       { label: { ar: "يوتيوب", en: "YouTube" }, value: "1.8 مليون", sub: { ar: "مشاهدة", en: "views" } },
       { label: { ar: "تيك توك", en: "TikTok" }, value: "597 ألف", sub: { ar: "مشاهدة", en: "views" } },
       { label: { ar: "إنستجرام", en: "Instagram" }, value: "398 ألف", sub: { ar: "مشاهدة", en: "views" } },
-      { label: { ar: "فيسبوك", en: "Facebook" }, value: "155 ألف", sub: { ar: "مشاهدة", en: "views" } },
+      { label: { ar: "فيسبوك", en: "Facebook" }, value: "255 ألف", sub: { ar: "مشاهدة", en: "views" } },
       { label: { ar: "سناب شات", en: "Snapchat" }, value: "102 ألف", sub: { ar: "مشاهدة", en: "views" } }
     ],
     total: { label: { ar: "إجمالي المتابعين", en: "Total followers" }, value: "10,624" },
