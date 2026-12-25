@@ -45,8 +45,8 @@ window.SM_WORKS = [
     },
     result: { ar: "1,074,243", en: "1,074,243" },
     resultNote: {
-      ar: "مشاهدة على المحتوى اللي عملناه، مجموع اللي كل منصة بتعلنه (فيسبوك وإنستجرام وتيك توك ويوتيوب)، والفترات مختلفة من منصة للتانية.",
-      en: "views on the content we produced, as reported by each platform (Facebook, Instagram, TikTok, YouTube). Reporting periods differ per platform."
+      ar: "إجمالي المشاهدات على المحتوى اللي عملناه من الصفر، مجموع اللي كل منصة بتعلنه (فيسبوك وإنستجرام وتيك توك ويوتيوب). المتابعين وعدد البوسترات والفيديوهات وأرقام كل منصة: [مستنية من الكابتن].",
+      en: "total views on content we built from zero, as reported by each platform (Facebook, Instagram, TikTok, YouTube). Followers, poster and video counts, and per-platform numbers: [waiting on the captain]."
     },
     images: ["captain-champions.webp", "captain-hands.webp"]
   },
@@ -62,7 +62,7 @@ window.SM_WORKS = [
     problem: { ar: "", en: "" },
     solution: { ar: "", en: "" },
     result: { ar: "", en: "" },
-    note: { ar: "شغل مستمر حوالي 2 لـ3 شهور", en: "Ongoing work for about 2 to 3 months" },
+    note: { ar: "اشتغلنا مع المعرض 3 شهور، وحققنا نتايج مرضية في المبيعات وعلى السوشيال ميديا (فيديوهات).", en: "We worked with the showroom for 3 months, with satisfying results in sales and on social media (videos)." },
     images: []
   },
   {
@@ -94,10 +94,11 @@ window.SM_WORKS = [
     field: { ar: "مركز شباب", en: "Youth centre" },
     place: { ar: "[المكان]", en: "[Place]" },
     date: { ar: "[التاريخ]", en: "[Date]" },
-    what: { ar: "تصوير · مونتاج · تغطية", en: "Filming · editing · coverage" },
+    what: { ar: "مونتاج", en: "Editing" },
     problem: { ar: "", en: "" },
     solution: { ar: "", en: "" },
     result: { ar: "", en: "" },
+    note: { ar: "الجهة سلّمت الميديا، إحنا عملنا المونتاج والتسليم.", en: "The client supplied the media, we did the editing and delivery." },
     images: []
   },
   {
@@ -109,7 +110,7 @@ window.SM_WORKS = [
     field: { ar: "مركز شباب", en: "Youth centre" },
     place: { ar: "[المكان]", en: "[Place]" },
     date: { ar: "[التاريخ]", en: "[Date]" },
-    what: { ar: "تصوير · مونتاج · تغطية", en: "Filming · editing · coverage" },
+    what: { ar: "مونتاج", en: "Editing" },
     problem: { ar: "", en: "" },
     solution: { ar: "", en: "" },
     result: { ar: "", en: "" },
@@ -124,7 +125,7 @@ window.SM_WORKS = [
     field: { ar: "مركز شباب · أكاديمية", en: "Youth centre · academy" },
     place: { ar: "[المكان]", en: "[Place]" },
     date: { ar: "[التاريخ]", en: "[Date]" },
-    what: { ar: "تصوير · مونتاج · تغطية", en: "Filming · editing · coverage" },
+    what: { ar: "مونتاج", en: "Editing" },
     problem: { ar: "", en: "" },
     solution: { ar: "", en: "" },
     result: { ar: "", en: "" },
@@ -139,7 +140,7 @@ window.SM_WORKS = [
     field: { ar: "أكاديمية", en: "Academy" },
     place: { ar: "[المكان]", en: "[Place]" },
     date: { ar: "[التاريخ]", en: "[Date]" },
-    what: { ar: "تصوير · مونتاج · تغطية", en: "Filming · editing · coverage" },
+    what: { ar: "مونتاج", en: "Editing" },
     problem: { ar: "", en: "" },
     solution: { ar: "", en: "" },
     result: { ar: "", en: "" },
