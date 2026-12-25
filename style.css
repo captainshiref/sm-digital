@@ -227,3 +227,22 @@ footer a:hover{color:var(--gold2)}
 .owner-strip{display:grid;gap:20px;align-items:center;border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--panel)}
 .owner-strip img{width:100%;max-width:260px;aspect-ratio:1;object-fit:cover;object-position:top center;border-radius:14px;border:1px solid var(--line)}
 @media (min-width:760px){.owner-strip{grid-template-columns:260px 1fr;gap:28px}}
+
+/* work log */
+.log{display:grid;gap:10px}
+.log-row{display:grid;grid-template-columns:74px 1fr auto;gap:14px;align-items:center;
+  border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--panel)}
+.log-row img{width:74px;height:56px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.log-main b{display:block;color:var(--text);font-size:.95rem}
+.log-main span{font-size:.8rem;color:var(--muted)}
+.log-what{font-size:.78rem;font-weight:700;color:var(--gold2);border:1px solid rgba(201,150,47,.32);
+  background:var(--gold-soft);border-radius:999px;padding:5px 11px;white-space:nowrap}
+@media (max-width:560px){.log-row{grid-template-columns:64px 1fr;grid-template-areas:"img main" "what what"}
+  .log-row img{grid-area:img;width:64px;height:52px}.log-main{grid-area:main}.log-what{grid-area:what;justify-self:start}}
+
+/* pricing note */
+.price-note{display:grid;gap:18px;border:1px solid rgba(201,150,47,.3);border-radius:var(--r);
+  padding:24px;background:rgba(201,150,47,.06)}
+.price-note b{display:block;color:var(--gold2);font-size:1.05rem;margin-bottom:8px}
+.price-note p{font-size:.93rem;color:var(--body);max-width:70ch}
+@media (min-width:820px){.price-note{grid-template-columns:1fr auto;align-items:center;gap:26px}}
