@@ -255,7 +255,7 @@ footer a:hover{color:var(--gold2)}
 @media (min-width:760px){.brand-grid{grid-template-columns:1fr 1fr}.brand-grid .b-card:first-child{grid-row:span 2}}
 .b-card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--panel);display:flex;flex-direction:column}
 .b-media{position:relative}
-.b-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.b-media img{width:100%;aspect-ratio:4/3;max-height:290px;object-fit:cover}
 .b-ph{display:grid;place-items:center;aspect-ratio:4/3;border-bottom:1px dashed rgba(201,150,47,.4);background:rgba(201,150,47,.05);color:var(--gold2);font-size:.75rem}
 .b-tag{position:absolute;top:10px;inset-inline-start:10px;background:rgba(7,11,19,.85);border:1px solid rgba(201,150,47,.45);
   color:var(--gold2);font-size:.68rem;font-weight:700;padding:4px 10px;border-radius:999px}
